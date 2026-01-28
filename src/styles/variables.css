@@ -1,0 +1,32 @@
+:root {
+  /* Colors */
+  --color-bg-primary: #F8FAFC; /* Very soft slate/blue white for main background */
+  --color-bg-secondary: #E3F2FD; /* Soft Blue */
+  --color-primary: #4A90E2; /* Trust Blue */
+  --color-primary-dark: #357ABD;
+  --color-text-main: #2C3E50;
+  --color-text-muted: #64748B;
+  --color-white: #FFFFFF;
+  --color-error: #ef4444;
+  --color-success: #10b981;
+
+  /* Typography */
+  --font-family-main: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-soft: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.01);
+
+  /* Border Radius */
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+}
